@@ -1,14 +1,14 @@
-# rs-MNIST
+# rs-mnist
 
-用 Rust + [Burn](https://burn.dev) 框架从零实现 MNIST 手写数字识别，支持训练、推理（原生 / ONNX Runtime）以及 ONNX 模型导出。
+用 Rust + [Burn](https://burn.dev) 框架从零实现 mnist 手写数字识别，支持训练、推理（原生 / ONNX Runtime）以及 ONNX 模型导出。
 
 ## 项目结构
 
 ```
-rs-MNIST/
+rs-mnist/
 ├── src/
 │   ├── main.rs          # 入口，子命令路由
-│   ├── data.rs          # MNIST 数据批处理
+│   ├── data.rs          # mnist 数据批处理
 │   ├── model.rs         # CNN 模型定义
 │   ├── training.rs      # 训练配置与 LearnerBuilder
 │   ├── infer.rs         # 原生 burn 推理
@@ -140,7 +140,7 @@ cargo run --release infer_v2 9.png
 | 读取 | 支持 RGB / RGBA / 灰度 |
 | 转灰度 | 自动转换 |
 | 缩放 | resize 到 28×28（Lanczos3） |
-| 反色 | 黑字白底 → 白字黑底（MNIST 格式） |
+| 反色 | 黑字白底 → 白字黑底（mnist 格式） |
 | 归一化 | 像素值 / 255 → [0, 1] |
 
 ---
